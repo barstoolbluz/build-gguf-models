@@ -1,0 +1,41 @@
+## Flox Environment Manifest -----------------------------------------
+##  GGUF model packages for llama.cpp — installable via flox install
+##  Each build produces $out/share/models/<model>.gguf
+##
+##  Packages are auto-discovered from .flox/pkgs/*.nix
+## -------------------------------------------------------------------
+# Flox manifest version managed by Flox CLI
+version = 1
+
+
+## Install Packages --------------------------------------------------
+[install]
+
+
+## Environment Variables ---------------------------------------------
+[vars]
+
+
+## Activation Hook ---------------------------------------------------
+[hook]
+
+
+## Profile script ----------------------------------------------------
+[profile]
+
+
+## Services ---------------------------------------------------------
+[services]
+
+
+## Include ----------------------------------------------------------
+[include]
+
+
+## Build and publish your own packages ------------------------------
+[build]
+
+
+## Other Environment Options -----------------------------------------
+[options]
+systems = ["x86_64-linux"]
